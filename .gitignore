@@ -1,0 +1,83 @@
+# OS / file manager noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+.python-version
+
+# Packaging / build artifacts
+build/
+dist/
+site/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+*.whl
+
+# Logs, reports, and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Project-generated datasets and training outputs
+data/
+runs/
+zips/
+annotations/
+
+# Model checkpoints and exported weights
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.ckpt
+*.h5
+*.weights
+*.safetensors
+
+# Archive files and packaged datasets
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# Local documents that should not be committed
+/DRAI_AI_Report.pdf
+/Internship_Certificate_AshutoshMishra.pdf

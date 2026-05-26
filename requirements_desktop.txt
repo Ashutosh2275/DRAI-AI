@@ -1,0 +1,9 @@
+# requirements_desktop.txt
+torch==2.1.0
+torchvision==0.16.0
+ultralytics==8.0.220
+roboflow==1.1.15
+opencv-python==4.8.1.78
+pyyaml==6.0.1
+tqdm
+numpy
